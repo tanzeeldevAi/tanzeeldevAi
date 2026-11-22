@@ -27,7 +27,7 @@
     },
     "mandela-collection": {
       "language": "JavaScript",
-      "stars": 0
+      "stars": 1
     },
     "reddit-lead-generation-ai-agent": {
       "language": "Python",
@@ -51,8 +51,8 @@
     },
     "zara-ai-laptop-agent": {
       "language": "Python",
-      "stars": 5
+      "stars": 6
     }
   },
-  "total_stars": 77
+  "total_stars": 79
 }
