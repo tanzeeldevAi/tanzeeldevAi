@@ -1,5 +1,5 @@
 {
-  "public_repos": 13,
+  "public_repos": 14,
   "repos": {
     "ai-meeting-assistant-copilot": {
       "language": "JavaScript",
@@ -42,6 +42,10 @@
       "stars": 0
     },
     "upwork-ai-proposal-bot": {
+      "language": "JavaScript",
+      "stars": 0
+    },
+    "voizy": {
       "language": "JavaScript",
       "stars": 0
     },
