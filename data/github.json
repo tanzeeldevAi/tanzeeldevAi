@@ -19,11 +19,11 @@
     },
     "google-business-profile-ai-automation": {
       "language": "Python",
-      "stars": 17
+      "stars": 18
     },
     "linkedin-automation-ai-agent": {
       "language": "Python",
-      "stars": 0
+      "stars": 1
     },
     "mandela-collection": {
       "language": "JavaScript",
@@ -58,5 +58,5 @@
       "stars": 6
     }
   },
-  "total_stars": 90
+  "total_stars": 92
 }
