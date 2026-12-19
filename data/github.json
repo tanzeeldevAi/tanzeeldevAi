@@ -19,7 +19,7 @@
     },
     "google-business-profile-ai-automation": {
       "language": "Python",
-      "stars": 18
+      "stars": 19
     },
     "linkedin-automation-ai-agent": {
       "language": "Python",
@@ -58,5 +58,5 @@
       "stars": 6
     }
   },
-  "total_stars": 92
+  "total_stars": 93
 }
