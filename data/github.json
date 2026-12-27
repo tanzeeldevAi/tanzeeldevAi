@@ -3,7 +3,7 @@
   "repos": {
     "ai-meeting-assistant-copilot": {
       "language": "JavaScript",
-      "stars": 88
+      "stars": 102
     },
     "ai-video-transcript-keyframes": {
       "language": "Python",
@@ -19,11 +19,11 @@
     },
     "google-business-profile-ai-automation": {
       "language": "Python",
-      "stars": 19
+      "stars": 20
     },
     "linkedin-automation-ai-agent": {
       "language": "Python",
-      "stars": 1
+      "stars": 2
     },
     "mandela-collection": {
       "language": "JavaScript",
@@ -31,7 +31,7 @@
     },
     "reddit-lead-generation-ai-agent": {
       "language": "Python",
-      "stars": 1
+      "stars": 2
     },
     "tanzeeldevAi": {
       "language": "Python",
@@ -43,7 +43,7 @@
     },
     "upwork-ai-proposal-bot": {
       "language": "JavaScript",
-      "stars": 0
+      "stars": 1
     },
     "voizy": {
       "language": "JavaScript",
@@ -51,12 +51,12 @@
     },
     "whatsapp-ai-chatbot-support-agent": {
       "language": "JavaScript",
-      "stars": 1
+      "stars": 2
     },
     "zara-ai-laptop-agent": {
       "language": "Python",
       "stars": 6
     }
   },
-  "total_stars": 121
+  "total_stars": 140
 }
